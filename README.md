@@ -1,1 +1,1 @@
-# JS-complete
+# JS-complete series
